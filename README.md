@@ -42,7 +42,7 @@ Classification Report
 
 - ## Confusion Matrix
 
-![Confusion Matrix](download.png)
+![Confusion Matrix](confusion_matrix.png)
 
 ## Error Analysis
 
