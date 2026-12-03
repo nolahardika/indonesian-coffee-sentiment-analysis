@@ -22,3 +22,36 @@ This project evaluates the performance of an Indonesian sentiment analysis model
 - Scikit-learn
 - Pandas
 - Matplotlib
+
+## Results
+
+Classification Report
+
+| Metric | Score |
+|---------|---------|
+| Accuracy | 45% |
+| Macro F1 | 0.37 |
+| Weighted F1 | 0.35 |
+
+### Key Findings
+
+- The model failed to identify neutral reviews.
+- Neutral sentiment recall was 0%.
+- Specialty coffee terminology such as aftertaste, body, and clean cup often led to incorrect predictions.
+- Positive reviews achieved the highest recall (86%).
+
+- ## Confusion Matrix
+
+![Confusion Matrix](download.png)
+
+## Error Analysis
+
+Examples of incorrectly classified reviews:
+
+| Review | True Label | Predicted Label |
+|----------|----------|----------|
+| Aftertaste cukup panjang | Positive | Negative |
+| Clean cup yang luar biasa | Positive | Negative |
+| Saya tidak tidak suka kopinya | Positive | Negative |
+
+The results suggest that the model struggles with specialty coffee terminology and complex negation structures.
